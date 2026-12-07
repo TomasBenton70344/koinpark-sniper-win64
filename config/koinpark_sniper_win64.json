@@ -1,0 +1,7 @@
+{
+  "package": "koinpark-sniper-win64",
+  "target": "Koinpark",
+  "version": "v2.1.1",
+  "arch": "x86_64",
+  "salt": "982b00"
+}
