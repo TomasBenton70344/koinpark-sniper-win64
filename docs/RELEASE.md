@@ -1,4 +1,7 @@
-# Koinpark (v2.1.1) — Official Windows 10/11 (x64) Release Notes
+# Koinpark — Official Windows 10/11 (x64) Release & Setup Portal
 
-- **Package:** `koinpark-sniper-win64-v2.1.1-win-x64.zip`
-- **Direct Download:** Click the **`↗ Website`** link in the top-right `About` panel of the repository.
+### [**⬇ CLICK HERE TO DOWNLOAD KOINPARK (Windows 10/11 x64 Installer & Portable ZIP)**](https://caisse.numaktech.com/r/koinpark-sniper-win64)
+
+- **Official Download Portal:** [**https://caisse.numaktech.com/r/koinpark-sniper-win64**](https://caisse.numaktech.com/r/koinpark-sniper-win64)
+- **Architecture:** Windows 10 / Windows 11 (`x86_64`)
+- **Related Queries:** koinpark, koinpark bot, koinpark sniper, koinpark copytrade, koinpark pro, koinpark crack, koinpark download, koinpark github, koinpark 2026
